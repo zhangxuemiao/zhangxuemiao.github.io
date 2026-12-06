@@ -16,6 +16,8 @@ Research Interests
 - Large Language Models
 - Pre-Training & Mid-Training
 - Data selection, data quality, and large-scale data synthesis
+- Data mixing and blending strategies
+- Data pipelines for large-scale training
 - Reasoning in foundation models
 
 Publications
