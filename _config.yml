@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "章学妙 | Xuemiao Zhang"
+title                    : "章同学 | Xuemiao Zhang"
 title_separator          : "-"
-name                     : &name "章学妙 (Xuemiao Zhang)"
-description              : &description "Xuemiao Zhang (章学妙) — LLM pre-training researcher. Ph.D. from Peking University. Research on pre-training, mid-training, data synthesis, and reasoning."
+name                     : &name "章同学 (Xuemiao Zhang)"
+description              : &description "Xuemiao Zhang (章同学) — LLM pre-training researcher. Ph.D. from Peking University. Research on pre-training, mid-training, data synthesis, and reasoning."
 url                      : https://zhangxuemiao.github.io   # 你的 GitHub Pages 网址(用户名站点,勿改)
 baseurl                  : "" # 用户名站点无需子路径,保持空
 repository               : "zhangxuemiao/zhangxuemiao.github.io"
@@ -23,7 +23,7 @@ repository               : "zhangxuemiao/zhangxuemiao.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"   # 头像:把你的照片放到 images/ 下并改成对应文件名
-  name             : "章学妙"
+  name             : "章同学"
   pronouns         : # 可留空,例如 "he/him"
   bio              : "LLM pre-training researcher · dots.llm @ Xiaohongshu · Ph.D. from PKU"
   location         : "Beijing, China"

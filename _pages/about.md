@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Xuemiao Zhang (章学妙)"
+title: "Xuemiao Zhang (章同学)"
 author_profile: true
 redirect_from: 
   - /about/
